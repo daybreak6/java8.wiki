@@ -62,3 +62,4 @@
 * 중간 연산
 * 최종 연산
 
+![표4-1](https://user-images.githubusercontent.com/24932090/42561558-6662a6b0-8534-11e8-8588-35aec79c790f.png)
